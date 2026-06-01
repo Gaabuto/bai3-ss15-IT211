@@ -1,0 +1,1 @@
+vì không có springboot security -> trả về thẳng dữ liệu
